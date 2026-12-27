@@ -1,7 +1,8 @@
 # Checklist for a real TIKI-100
 
-The game is tested in MAME only, which does not model the TIKI's wait states. This list is
-for the first run on a real machine, the most important things first.
+The game has been run on a real TIKI-100, but the automatic tests use MAME, which does not
+model the TIKI's wait states. This list is for trying the game on a real machine, the most
+important things first.
 
 Write the disk that fits the drive (200, 400 or 800 KB; all have 10 sectors of 512 bytes a
 track, MFM) to a disk without write protection. Note the machine's revision, its ROM

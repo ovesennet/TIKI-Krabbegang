@@ -22,8 +22,8 @@ them home to the hut before the time is up.
 
 The name, art, levels, sounds and music are the game's own.
 
-It is tested in MAME 0.287. It has not been run on a real TIKI-100; there is a
-[checklist](docs/HARDWARE-TEST.md) for that.
+It is tested in MAME 0.287 and on a real TIKI-100. There is a
+[checklist](docs/HARDWARE-TEST.md) for trying it on other machines.
 
 ## How to play
 
