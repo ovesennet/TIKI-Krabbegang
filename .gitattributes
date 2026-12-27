@@ -1,0 +1,7 @@
+* text=auto
+
+*.dsk   binary
+*.png   binary
+
+*.asm   text eol=lf
+*.inc   text eol=lf

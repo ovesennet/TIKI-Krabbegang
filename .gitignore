@@ -1,0 +1,25 @@
+# Everything here is made by build.ps1 and the tests
+/build/
+*.o
+
+# Made by release.ps1: the disks, the zip and the guide
+/release/
+
+# The TIKI-100's ROMs, for MAME and for the font (build.ps1 needs them)
+/roms/
+
+# The player's own disk, with the progress. workbase.dsk and base-*.dsk are tracked
+dsk/work.dsk
+
+__pycache__/
+*.pyc
+
+# MAME's own state, should it be written here
+cfg/
+nvram/
+snap/
+*.sta
+
+.vscode/
+Thumbs.db
+desktop.ini
