@@ -1,5 +1,7 @@
 # Krabbegang
 
+<p align="center"><img src="img/boks.png" width="420" alt="A mock-up of a game box for Krabbegang"></p>
+
 A crowd-rescue puzzle game for the Norwegian **TIKI-100** computer (Z80 at 4 MHz, CP/M,
 256x256 in 16 colours, AY-3-8912), written in Z80 assembly.
 
