@@ -134,7 +134,7 @@ builds the game and makes the three disks, the guide and `Krabbegang.zip` in `re
 To play in MAME, from this folder:
 
 ```powershell
-C:\mame287\mame.exe tiki100 -rompath "$PWD\roms" -flop1 "$PWD\dsk\work.dsk" -ctrlrpath "$PWD\tools\mame-ctrlr" -ctrlr tiki
+C:\mame287\mame.exe tiki100 -rompath "$PWD\roms" -flop1 "$PWD\dsk\work.dsk" -slot1 "" -slot2 "" -ctrlrpath "$PWD\tools\mame-ctrlr" -ctrlr tiki
 ```
 
 ## Tests
